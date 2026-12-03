@@ -16,6 +16,3 @@ I'm a Research Data Analyst in Cardiovascular Medicine at Indiana University Sch
 ### 📊 GitHub stats
 ![Metrics](/github-metrics.svg)
 
-<p align="left">
-  <img src="https://api.boot.dev/v1/users/public/7811069d-b434-489f-89c2-1bb01d3eea20/thumbnail" alt="Boot.dev profile card" />
-</p>

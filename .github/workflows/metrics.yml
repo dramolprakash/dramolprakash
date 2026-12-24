@@ -28,7 +28,7 @@ jobs:
 
           # Contribution calendar (the 3D green bars)
           plugin_isocalendar: yes
-          plugin_isocalendar_duration: half-year
+          plugin_isocalendar_duration: full-year
 
           # Most-used languages across your repos
           plugin_languages: yes

@@ -15,5 +15,5 @@ I'm a Research Data Analyst in Cardiovascular Medicine at Indiana University Sch
 **On the side:** Flutter / Dart for mobile apps
 
 ### 📊 GitHub stats
-<img src="/github-metrics.svg" width="100%">
+![Metrics](/github-metrics.svg)
 
